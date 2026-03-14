@@ -1,0 +1,28 @@
+// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Lead {
+  id            String   @id @default(cuid())
+  name          String
+  phone         String
+  email         String?
+  concern       String?
+  source        String?
+  formName      String?  @default("hair-transformation-form")
+  status        String   @default("NEW")
+  telecrmSynced Boolean  @default(false)
+  telecrmId     String?
+  syncedAt      DateTime?
+  error         String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@map("leads")
+}
