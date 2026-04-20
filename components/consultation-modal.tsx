@@ -289,7 +289,7 @@ const CombinedSection = () => {
               <div className="absolute bottom-4 left-4 z-20 bg-white/90 px-3 py-1.5 rounded-full shadow-md max-w-[90%]">
                 <div className="flex items-center space-x-2 truncate">
                   <div className="w-2.5 h-2.5 bg-green-500 rounded-full flex-shrink-0"></div>
-                  <span className="text-blue-500 font-medium text-sm truncate">Addgrow Hair Clinic</span>
+                  <span className="text-blue-500 font-medium text-sm truncate">Adgro Hair Clinic</span>
                 </div>
               </div>
               
