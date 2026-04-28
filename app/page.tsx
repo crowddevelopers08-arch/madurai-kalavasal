@@ -13,6 +13,7 @@ import { NewFAQSection } from "@/components/newfaq"
 import NewFooter from "@/components/newfooter"
 import CombinedSection from "@/components/consultation-modal"
 import { VideoTestimonials } from "@/components/newyoutubevidoe"
+import { InstagramVideoShowcase } from "@/components/instagram-video-showcase"
 
 
 
@@ -28,6 +29,7 @@ export default function HomePage() {
        <NewBeforeAfterGallery />
        </section>
        <VideoTestimonials />
+       <InstagramVideoShowcase />
           <NewTrustHighlights />
       <Newproblem />
       <section id="services">
